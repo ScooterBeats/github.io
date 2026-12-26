@@ -55,8 +55,8 @@
       "kind": 2
     },
     {
-      "name": "ScooterzWRLD"
-      "address": "https://scooterserver.onrender.com"
+      "name": "ScooterzWRLD",
+      "address": "https://scooterserver.onrender.com",
       "kind": 0
 }
   ],
